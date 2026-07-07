@@ -1,0 +1,440 @@
+/* main */
+/* banner */
+
+.banner_inner {
+  display: flex;
+  margin: 100px 0 200px 0;
+}
+
+.banner_left {
+  width: 35%;
+  margin: 200px 100px 0 100px;
+}
+
+.banner_left h2 {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.banner_left h4 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.banner_left p {
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 20px;
+  color: #404040;
+  line-height: 1.7;
+}
+
+.bg-img {
+  position: relative;
+  height: 600px;
+}
+
+.bg-shape {
+  position: absolute;
+  top: 0;
+  left: 100px;
+  width: 700px;
+  height: 600px;
+  background: #2d3da5;
+  border-radius: 40% 60% 80% 50%;
+  transform: rotate(-20deg);
+
+  animation: blobMove 8s ease-in-out infinite;
+}
+
+@keyframes blobMove {
+  0% {
+    transform: rotate(-20deg) scale(1);
+    border-radius: 40% 60% 80% 50%;
+  }
+
+  25% {
+    transform: rotate(-18deg) scale(1.05);
+    border-radius: 60% 50% 70% 60%;
+  }
+
+  50% {
+    transform: rotate(-22deg) scale(0.95);
+    border-radius: 60% 40% 60% 80%;
+  }
+
+  75% {
+    transform: rotate(-19deg) scale(1.03);
+    border-radius: 45% 65% 75% 55%;
+  }
+
+  100% {
+    transform: rotate(-20deg) scale(1);
+    border-radius: 40% 60% 80% 50%;
+  }
+}
+
+.bg-img-img img {
+  position: absolute;
+}
+
+.bg-img1 {
+  z-index: 1;
+  top: 70px;
+  left: -50px;
+}
+
+.bg-img2 {
+  top: 40px;
+  left: 20px;
+}
+
+.bg-img3 {
+  top: 330px;
+  left: 500px;
+  width: 200px;
+}
+
+/* philosophy */
+/* content1 */
+#content1 {
+  text-align: center;
+}
+
+#content1 h1 {
+  font-size: 50px;
+  padding-bottom: 50px;
+}
+
+.cha_FHE {
+  display: flex;
+  justify-content: center;
+}
+
+.cha_FHE p {
+  font-size: 28px;
+  font-weight: 600;
+  color: #2D3DA5;
+}
+
+.cha_FHE img {
+  border-radius: 50%;
+  width: 450px;
+  padding: 0 10px 30px 10px;
+}
+
+.healthy {
+  margin-top: 70px;
+}
+
+
+/* chacha */
+#content2 {
+  margin-top: 150px;
+  display: flex;
+}
+
+.content2_left,
+.content2_right {
+  width: 50%;
+}
+
+.content2_left img {
+  width: 100%;
+}
+
+.content2_right {
+  background: url(../set/img/chacha.jpg) no-repeat center/cover;
+  position: relative;
+}
+
+.content2_right::before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.92);
+  position: absolute;
+}
+
+.content2_right>* {
+  position: relative;
+  z-index: 1;
+}
+
+.content2_right_desc {
+  width: 70%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.content2_right_desc .circleLogo {
+  padding-bottom: 40px;
+}
+
+.content2_right_desc h4 {
+  font-size: 25px;
+  padding-bottom: 40px;
+
+}
+
+.content2_right_desc p {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  color: #404040;
+  line-height: 1.7;
+}
+
+/* content3 */
+#content3 {
+  height: 700px;
+  background-color: #f0f0f0;
+
+  background-image:
+    url("../set/img/panda1.b1fa8732.png"),
+    url("../set/img/earth.cbcb0dfa.svg");
+
+  background-repeat:
+    no-repeat,
+    no-repeat;
+
+  background-size:
+    350px auto,
+    900px auto;
+
+  background-position:
+    right 120px bottom 0,
+    calc(100% + 80px) calc(100% + 50px);
+}
+
+.content3_left {
+  width: 50%;
+  padding: 0 200px 0 100px;
+}
+
+.content3_left img {
+  padding: 100px 0 20px 0;
+}
+
+.content3_left h1 {
+  font-size: 50px;
+  padding: 0 0 30px 0;
+}
+
+.content3_box {
+  display: inline-block;
+  border: 3px solid #ddd;
+  border-radius: 20px;
+  margin-bottom: 30px;
+}
+
+.content3_box_inner {
+  padding: 20px 40px;
+}
+
+.content3_box .slot-counter,
+.store-text {
+  font-size: 40px;
+  font-weight: 500;
+  color: #2D3DA5;
+}
+
+.content3_box p {
+  padding-top: 50px;
+  font-size: 20px;
+}
+
+.content3_note {
+  color: #a3a3a3;
+}
+
+
+/* content4 */
+/* content4 */
+#content4 {
+  height: 100vh;
+  min-height: 900px;
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: url("../set/img/h-bg.d391db80.jpg") center/cover no-repeat;
+}
+
+/* 전체 원 크기 */
+.content4_circle {
+  width: 700px;
+  height: 700px;
+
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transform: translateY(-6px);
+}
+
+/* 파란 링 */
+.circle_mask {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+
+  z-index: 3;
+  pointer-events: none;
+}
+
+/* 검은 원 */
+.content4_center {
+  width: 490px;
+  height: 490px;
+  border-radius: 50%;
+
+  position: relative;
+  overflow: hidden;
+
+  z-index: 2;
+}
+
+/* 검은 원 안쪽 배경 */
+.center_bg {
+  position: absolute;
+  inset: 0;
+
+  background: url("../set/img/h-m-bg.b6fb67b1.jpg") center/cover no-repeat;
+  z-index: 0;
+}
+
+.center_bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.62);
+}
+
+/* Swiper */
+.content4Swiper {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.content4Swiper .swiper-wrapper {
+  height: 100%;
+}
+
+.content4Swiper .swiper-slide {
+  height: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 내용 */
+.slide_contents {
+  width: 75%;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+  color: #fff;
+
+  padding-top: 68px;
+  box-sizing: border-box;
+}
+
+/* 판다 로고 */
+.slide_logo {
+  width: 64px;
+  margin-bottom: 34px;
+
+  filter: brightness(0) invert(1);
+}
+
+.slide_contents h2 {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 24px;
+}
+
+.slide_contents p {
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 1.38;
+  margin-bottom: 20px;
+  word-break: keep-all;
+}
+
+.slide_contents span {
+  display: block;
+
+  width: 78%;
+  font-size: 16px;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.72);
+
+  word-break: keep-all;
+}
+
+/* 화살표 */
+.content4_arrows {
+  position: absolute;
+  left: 50%;
+  bottom: 54px;
+  transform: translateX(-50%);
+
+  z-index: 5;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 46px;
+}
+
+.content4_arrows button {
+  width: 42px;
+  height: 42px;
+
+  background: none;
+  border: none;
+  padding: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.content4_arrows button img {
+  width: 34px;
+  display: block;
+}
+
+.content4_prev img {
+  transform: rotate(180deg);
+}
+
+.content4_arrows button.is-disabled {
+  opacity: 0.3;
+  pointer-events: none;
+}

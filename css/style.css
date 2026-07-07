@@ -1,0 +1,15 @@
+html,
+body {
+  overflow-x: hidden;
+}
+
+.header {}
+
+.main {}
+
+.footer {}
+
+.container {
+  width: 1160px;
+  margin: 0 auto;
+}
